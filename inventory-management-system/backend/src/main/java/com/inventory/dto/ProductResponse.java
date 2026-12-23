@@ -1,0 +1,16 @@
+package com.inventory.dto;
+
+import java.math.BigDecimal;
+
+public record ProductResponse(
+    Long id,
+    String name,
+    String sku,
+    String description,
+    BigDecimal price,
+    Long supplierId,
+    String supplierName,
+    Integer quantity,
+    Integer minThreshold,
+    boolean lowStock
+) {}
